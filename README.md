@@ -12,14 +12,6 @@
 - 🌍 I speak **English, Arabic, and Turkish**
 - 💬 Ask me about web development, automation, or deploying on Vercel
 
-## 🌐 Socials:
-
-<p align="left">
-  <a href="https://www.linkedin.com/in/a7med-alshatebi-1a3841380" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  
-  
 
 ## 💻 Tech Stack:
 
