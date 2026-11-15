@@ -7,10 +7,10 @@
 ## 🖐️ About Me:
 
 - 🌱 I'm currently exploring **Cloud, AI, and next-gen web frameworks**
-- ⚡ My favorite stack is **React, TypeScript, Node.js, C++**
+- ⚡ My favorite stack is **React, TypeScript, Node.js, Sql, Java**
 - 🎯 I'm focused on **Clean code • Automation • Community**
 - 🌍 I speak **English, Arabic, and Turkish**
-- 💬 Ask me about web development, automation, or deploying on Vercel
+- 💬 Ask me about web development, database, or deploying 
 
 
 ## 💻 Tech Stack:
