@@ -8,9 +8,8 @@
 
 - 🌱 I'm currently exploring **Cloud, AI, and next-gen web frameworks**
 - ⚡ My favorite stack is **React, TypeScript, Node.js, Sql, Java**
-- 🎯 I'm focused on **Clean code • Automation • Community**
 - 🌍 I speak **English, Arabic, and Turkish**
-- 💬 Ask me about web & database development , or deploying 
+- 💬 Ask me about web & database development , or deploying
 
 
 ## 💻 Tech Stack:
