@@ -6,9 +6,9 @@
 
 ## 👾 Under the Hood:
 
-- ⚡ My favorite stack is **React, TypeScript, Node.js**
+- ⚡ Powered by**React, TypeScript, Node.js**
 - 🌍 Fluent in **English, Arabic, and Turkish**
-- 💬 Ask me about web development & deploying
+- 💬 Ask me about crafting, breaking, fixing and deploying web app
 
 
 ## 💻 Tech Stack:
