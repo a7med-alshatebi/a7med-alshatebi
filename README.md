@@ -4,7 +4,7 @@
 
 
 
-## 🖐️ About Me:
+## 👾 Under the Hood:
 
 - ⚡ My favorite stack is **React, TypeScript, Node.js**
 - 🌍 Fluent in **English, Arabic, and Turkish**
