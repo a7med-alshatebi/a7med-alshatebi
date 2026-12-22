@@ -1,8 +1,8 @@
 
 ## 👾 Under the Hood:
 
-- ⚡ Powered by **React, TypeScript, Node.js**
-- 🌍 Fluent in **English, Arabic, and Turkish**
+- 💥 Powered by **React, TypeScript, Next.js**
+- 🌐 Fluent in **English, Arabic, and Turkish**
 - 💬 Ask me about crafting, breaking, fixing and deploying web app
 ## 💻 Tech Stack:
 <p align="left">
