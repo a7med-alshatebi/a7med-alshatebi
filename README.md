@@ -6,9 +6,9 @@
 
 ## 🖐️ About Me:
 
-- ⚡ My favorite stack is **React, TypeScript, Node.js, Sql, Java**
-- 🌍 I speak **English, Arabic, and Turkish**
-- 💬 Ask me about web & database development , or deploying
+- ⚡ My favorite stack is **React, TypeScript, Node.js**
+- 🌍 Fluent in **English, Arabic, and Turkish**
+- 💬 Ask me about web development & deploying
 
 
 ## 💻 Tech Stack:
