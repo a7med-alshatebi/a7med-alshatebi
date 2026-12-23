@@ -1,7 +1,7 @@
 
 ## 👾 Under the Hood:
 
-- 💥 Powered by **React, TypeScript, Next.js**
+- 💥 Powered by **React.js, Next.js**
 - 🌐 Fluent in **English, Arabic, and Turkish**
 - 💬 Ask me about crafting, breaking, fixing and deploying web app
 ## 💻 Tech Stack:
